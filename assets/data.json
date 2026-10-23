@@ -116,8 +116,8 @@
       "titulo": "Development of an open-source educational translation tool",
       "descricao": "Creates a student-oriented translation support tool to teach practical translation workflows while promoting open-source and educational use cases.",
       "status": "In progress",
-      "resultado": "Report",
-      "github": "https://github.com/LE-Lab-UM/OTT"
+      "resultado": "Article",
+      "github": "https://github.com/le-lab-um/edu-translation-tool"
     }
   ]
 }
